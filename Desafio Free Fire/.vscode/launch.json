@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Panavideo/OneDrive/Área de Trabalho/Estácio - ADS/2º Período/Estruturas de Dados",
-      "program": "c:/Users/Panavideo/OneDrive/Área de Trabalho/Estácio - ADS/2º Período/Estruturas de Dados/build/Debug/outDebug",
+      "cwd": "c:/Users/Panavideo/OneDrive/Área de Trabalho/Estácio - ADS/2º Período/Estruturas de Dados/Desafio Free Fire",
+      "program": "c:/Users/Panavideo/OneDrive/Área de Trabalho/Estácio - ADS/2º Período/Estruturas de Dados/Desafio Free Fire/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
